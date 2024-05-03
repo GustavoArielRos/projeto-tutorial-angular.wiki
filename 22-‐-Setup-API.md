@@ -5,9 +5,11 @@
 * link da api no github: https://github.com/matheusbattisti/curso_adonis_api_yt
 
 * agora temos que instalar o node:
+
 ![image](https://github.com/GustavoArielRos/projeto-tutorial-angular/assets/101509337/89559d25-80c5-4968-9da7-38745eaa690f)
 
 * rodar a API
+
 ![image](https://github.com/GustavoArielRos/projeto-tutorial-angular/assets/101509337/e516ff98-a7b6-4d39-a8f2-7691e61bd20c)
 
 * so que isso da merda
@@ -17,6 +19,7 @@
 * depois dar ctrl c + ctrl v no arquivo ".env.example"
 * e renomear esse novo arquivo de ".env"
 * a gente vai trocar o valor da key nesse arquivo por um que a gente gerou
+
 ![image](https://github.com/GustavoArielRos/projeto-tutorial-angular/assets/101509337/34106b0b-0dc6-4ced-8cfb-2dcbf8959c0d)
 
 * agora vou rodar de novo o código e vai dar certo
