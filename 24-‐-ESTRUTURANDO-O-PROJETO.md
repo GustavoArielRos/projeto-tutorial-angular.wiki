@@ -16,5 +16,17 @@
 
 # Mexendo no app.component.html(componente principal)
 
+![image](https://github.com/GustavoArielRos/projeto-tutorial-angular/assets/101509337/898111a3-d570-49b0-a989-72eec3ca4c3e)
+
+# Mexendo no app-routing.module.ts ( route )
+
+* declarando minhas páginas aqui
+
+![image](https://github.com/GustavoArielRos/projeto-tutorial-angular/assets/101509337/8cb8ed9a-b139-462d-a5d7-29d49db47e40)
+
+# fazendo o Header
+
+![image](https://github.com/GustavoArielRos/projeto-tutorial-angular/assets/101509337/d9503ccc-b8cb-48b0-9e9c-aca97ffc0efb)
+
 
 
