@@ -56,3 +56,26 @@
 * vou criar o enviroments onde vai ter a URL
 
 ![image](https://github.com/GustavoArielRos/projeto-tutorial-angular/assets/101509337/8b100124-2d66-4c1a-bb32-b75f8b47efb7)
+
+* aqui onde fica a URL base
+
+![image](https://github.com/GustavoArielRos/projeto-tutorial-angular/assets/101509337/b18d40c9-ff24-4f67-9eb4-6e064b6ab002)
+
+![image](https://github.com/GustavoArielRos/projeto-tutorial-angular/assets/101509337/75a37f3d-6f0d-4721-8adc-3e509cf878d3)
+
+![image](https://github.com/GustavoArielRos/projeto-tutorial-angular/assets/101509337/cb8f3bfb-10e4-4cf3-9ffc-91ff29f4206a)
+
+# Voltando para o componente pai
+
+![image](https://github.com/GustavoArielRos/projeto-tutorial-angular/assets/101509337/2d109c7a-06d4-4258-bb88-fe972fae644a)
+
+# Vamos ligar a API
+
+![image](https://github.com/GustavoArielRos/projeto-tutorial-angular/assets/101509337/335b0fe6-53b8-4e91-bf1f-5ea92fc1a1ee)
+
+* eu usei la o site , upei , porém com imagem tava dizendo que era muito grande então eu enviei seu imagem e deu certo
+
+![image](https://github.com/GustavoArielRos/projeto-tutorial-angular/assets/101509337/48f8fbe6-b434-404d-be28-e25ac1ff439a)
+
+
+* vai ser um pouco intenso agora de entender hahahaa
