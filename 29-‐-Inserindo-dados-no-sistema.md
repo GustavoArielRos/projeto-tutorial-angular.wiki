@@ -34,3 +34,25 @@
 ![image](https://github.com/GustavoArielRos/projeto-tutorial-angular/assets/101509337/e1573532-7987-4fb8-9fab-cef58e374249)
 
 * ai o "new-moment" componente pai, vai receber esses dados
+
+![image](https://github.com/GustavoArielRos/projeto-tutorial-angular/assets/101509337/7969cd4c-b4af-4498-82f1-df65707b92c5)
+
+* OBS: description da interface moment é uma string 
+
+* async --> é porque esse método vai ter interação com API
+
+
+![image](https://github.com/GustavoArielRos/projeto-tutorial-angular/assets/101509337/e1336b2d-ea14-41d1-bffb-5c6f1e6341e4)
+
+* nessa parte acima eu basicamente estou recebendo os dados do formulário (component moments) e adicionando na variável criada nesse método
+* porém agora esse método precisa também realizar outros passos que são esses:
+
+![image](https://github.com/GustavoArielRos/projeto-tutorial-angular/assets/101509337/2e88d145-33f3-40ab-8762-36e5c12e187e)
+
+![image](https://github.com/GustavoArielRos/projeto-tutorial-angular/assets/101509337/d99954f5-6463-4524-8517-b77ba528db4d)
+
+* vamos usar a URL de API em vários locais, então a gente tem que deixar ela em um local para não ficar toda hora fazendo ela
+
+* vou criar o enviroments onde vai ter a URL
+
+![image](https://github.com/GustavoArielRos/projeto-tutorial-angular/assets/101509337/8b100124-2d66-4c1a-bb32-b75f8b47efb7)
