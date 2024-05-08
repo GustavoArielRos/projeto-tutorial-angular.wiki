@@ -16,6 +16,10 @@
 
 # Componete Mensagem
 
-![image](https://github.com/GustavoArielRos/projeto-tutorial-angular/assets/101509337/a1fedeb3-c88b-48c6-82e4-e5847f0e3117)
+![image](https://github.com/GustavoArielRos/projeto-tutorial-angular/assets/101509337/86b2a75d-a1e1-47b7-96ff-e86948f5f6af)
+
+![image](https://github.com/GustavoArielRos/projeto-tutorial-angular/assets/101509337/b8e7a517-2f22-4204-a1d6-45c939e03187)
+
+
 
 
